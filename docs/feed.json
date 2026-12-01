@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:56:50.047842Z",
+  "generated_at": "2026-12-01T22:56:59.523971Z",
   "feeds": {
     "12C22AD2-7740-46E9-9676-C051C9C6D674.xml": {
       "source_url": "http://feed.getrix.it/xml/12C22AD2-7740-46E9-9676-C051C9C6D674.zip",
@@ -36055,7 +36055,7 @@
               "#text": "2026-06-30T15:49:02"
             },
             "DataModifica": {
-              "#text": "2026-11-17T12:31:16"
+              "#text": "2026-11-30T10:29:00"
             },
             "Descrizioni": {
               "Descrizione": {
@@ -36152,14 +36152,14 @@
               "Immagine": [
                 {
                   "@attributes": {
-                    "IDImmagine": "531225769",
+                    "IDImmagine": "531225777",
                     "Tipo": "F"
                   },
                   "URL": {
                     "#text": "https://res.getrix.it/media/ad/130488552/1/m.jpg"
                   },
                   "DataModifica": {
-                    "#text": "2026-06-30T14:01:21"
+                    "#text": "2026-06-30T14:02:14"
                   },
                   "Titolo": {
                     "#text": "Salone"
@@ -36296,14 +36296,14 @@
                 },
                 {
                   "@attributes": {
-                    "IDImmagine": "531225777",
+                    "IDImmagine": "531225769",
                     "Tipo": "F"
                   },
                   "URL": {
                     "#text": "https://res.getrix.it/media/ad/130488552/9/m.jpg"
                   },
                   "DataModifica": {
-                    "#text": "2026-06-30T14:02:14"
+                    "#text": "2026-06-30T14:01:21"
                   },
                   "Titolo": {
                     "#text": "Salone"
@@ -49072,7 +49072,7 @@
               "#text": "2026-10-02T14:09:09"
             },
             "DataModifica": {
-              "#text": "2026-10-28T12:00:33"
+              "#text": "2026-11-30T11:24:47"
             },
             "Descrizioni": {
               "Descrizione": {
@@ -49083,7 +49083,7 @@
                   "#text": "OTTIMO BILOCALE ARREDATO CON POSTO AUTO E CANTINA!"
                 },
                 "Testo": {
-                  "#text": "PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE MAURIZIO AL 3315804563 LIBERO SUBITO. In posizione strategica, nelle immediate vicinanze del centro di Busto Garolfo e sul condine di Legnano, proponiamo in vendita un bilocale situato al primo piano, inserito in un contesto condominiale con spese contenute. L'immobile si presenta in ottimo stato manutentivo, ed è composto da un accogliente soggiorno, cucina separata, ampia camera matrimoniale e bagno completamente ristrutturato, dotato di tutti i sanitari e di un comodo box doccia. Completa l'abitazione un ampio balcone che collega il soggiorno alla camera, garantendo un piacevole sfogo esterno. L'appartamento viene venduto arredato ed è caratterizzato da diverse migliorie recentemente apportate, tra cui infissi in PVC con doppi vetri appena sostituiti, caldaia a condensazione Vaillant ancora in garanzia, tapparelle motorizzate in alluminio e climatizzatore Daikin. A completare la proprietà troviamo una cantina e un posto auto assegnato. Le spese condominiali ammontano a soli € 50 mensili. Una soluzione pronta da abitare, ideale per chi desidera vivere in un ambiente confortevole, senza rinunciare alla comodità del centro e alla vicinanza dei principali servizi."
+                  "#text": "PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE MAURIZIO AL 3315804563 LIBERO SUBITO. In posizione strategica, nelle immediate vicinanze del centro di Busto Garolfo e sul confine di Legnano, proponiamo in vendita un bilocale situato al primo piano, inserito in un contesto condominiale con spese contenute. L'immobile si presenta in ottimo stato manutentivo, ed è composto da un accogliente soggiorno, cucina separata, ampia camera matrimoniale e bagno completamente ristrutturato, dotato di tutti i sanitari e di un comodo box doccia. Completa l'abitazione un ampio balcone che collega il soggiorno alla camera, garantendo un piacevole sfogo esterno. L'appartamento viene venduto arredato ed è caratterizzato da diverse migliorie recentemente apportate, tra cui infissi in PVC con doppi vetri appena sostituiti, caldaia a condensazione Vaillant ancora in garanzia, tapparelle motorizzate in alluminio e climatizzatore Daikin. A completare la proprietà troviamo una cantina e un posto auto assegnato. Le spese condominiali ammontano a soli € 50 mensili. Una soluzione pronta da abitare, ideale per chi desidera vivere in un ambiente confortevole, senza rinunciare alla comodità del centro e alla vicinanza dei principali servizi."
                 },
                 "TestoBreve": {}
               }
@@ -49096,7 +49096,7 @@
                 "#text": "1"
               },
               "Piano": {
-                "#text": "1"
+                "#text": "2"
               },
               "PianiEdificio": {
                 "#text": "3"
@@ -52010,6 +52010,679 @@
                   },
                   "Posizione": {
                     "#text": "22"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@attributes": {
+              "IDImmobile": "193806334"
+            },
+            "CodiceNazione": {
+              "#text": "IT"
+            },
+            "CodiceComune": {
+              "#text": "015046"
+            },
+            "Comune": {
+              "#text": "Canegrate"
+            },
+            "Strada": {
+              "@attributes": {
+                "IDStrada": "54"
+              },
+              "#text": "via"
+            },
+            "Indirizzo": {
+              "#text": "Zara"
+            },
+            "PubblicaCivico": {
+              "#text": "false"
+            },
+            "Cap": {
+              "#text": "20039"
+            },
+            "PubblicaIndirizzo": {
+              "#text": "true"
+            },
+            "Latitudine": {
+              "#text": "45.57089996"
+            },
+            "Longitudine": {
+              "#text": "8.92199993"
+            },
+            "Zoom": {
+              "#text": "12"
+            },
+            "PubblicaMappa": {
+              "#text": "true"
+            },
+            "Categoria": {
+              "#text": "1"
+            },
+            "Contratto": {
+              "#text": "V"
+            },
+            "Tipologia": {
+              "@attributes": {
+                "IDTipologia": "3"
+              },
+              "#text": "Villa"
+            },
+            "NrLocali": {
+              "#text": "2"
+            },
+            "Prezzo": {
+              "#text": "159000.0000"
+            },
+            "TrattativaRiservata": {
+              "#text": "false"
+            },
+            "MQSuperficie": {
+              "#text": "67"
+            },
+            "Riferimento": {
+              "#text": "VILLAFFITTATA"
+            },
+            "TipoSpese": {
+              "#text": "0"
+            },
+            "TipoProprieta": {
+              "#text": "1"
+            },
+            "Reddito": {
+              "#text": "true"
+            },
+            "DataInserimento": {
+              "#text": "2026-10-14T02:12:20"
+            },
+            "DataModifica": {
+              "#text": "2026-11-30T11:04:47"
+            },
+            "Descrizioni": {
+              "Descrizione": {
+                "@attributes": {
+                  "Lingua": "IT"
+                },
+                "Titolo": {
+                  "#text": "PORZIONE DI VILLA INDIPENDENTE GIARDINO PRIVATO BOX DOPPIO"
+                },
+                "Testo": {
+                  "#text": "IMMOBILE ATTUALMENTE REGOLARMENTE LOCATO CON CONTRATTO DI LOCAZIONE IN ESSERE FINO AL 30/09/2027, GARANTITA QUINDI RENDITA MENSILE SINO QUEL PERIODO DOVE L’IMMOBILE VERRÀ LIBERATO DALL'ATTUALE INQUILINO. PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE IVAN AL 335-1333080. CANEGRATE – VIA ZARA 16 -- PORZIONE DI VILLA INDIPENDENTE CON GIARDINO PRIVATO DI 200 MQ E BOX DOPPIO/DEPANDANCE. INDIPENDENZA, TRANQUILLITÀ E STAZIONE FERROVIARIA A POCO PIÙ DI 5 MINUTI A PIEDI! In tranquilla zona residenziale di Canegrate, in Via Zara, proponiamo in vendita una graziosa porzione di villa completamente indipendente, caratterizzata da un ampio giardino privato e da una posizione particolarmente strategica, ideale per chi desidera in posizione riservata ma senza rinunciare alla comodità dei principali servizi. Uno dei maggiori punti di forza è sicuramente la vicinanza alla stazione ferroviaria di Canegrate, raggiungibile comodamente a piedi in poco più di 5 minuti! Una soluzione particolarmente interessante per chi si sposta quotidianamente in treno per lavoro o studio, anche in direzione Milano. La posizione consente inoltre di raggiungere agevolmente Legnano e di usufruire dei numerosi servizi presenti sul territorio, tra cui negozi, supermercati, scuole, farmacie, attività commerciali e servizi di prima necessità. L'abitazione, di circa 70 mq, si sviluppa tra il piano rialzato e il piano seminterrato, con ambienti ben distribuiti e funzionali. Al piano rialzato troviamo un piacevole patio/terrazzo coperto d'ingresso, ideale anche per trascorrere momenti di relax all'aperto: troviamo poi il soggiorno, la cucina separata, il bagno con doccia e un'ampia camera matrimoniale. Attraverso una scala interna si raggiunge il piano seminterrato, dove è presente un ulteriore locale, attualmente organizzato come cameretta, che offre uno spazio aggiuntivo da utilizzare secondo le proprie esigenze. Le fotografie di questo ambiente verranno inserite prossimamente nell'annuncio. IL VERO VALORE AGGIUNTO? L'INDIPENDENZA TOTALE E IL GIARDINO PRIVATO DI CIRCA 200 MQ! Un ampio spazio esterno esclusivo, perfetto per chi possiede animali domestici, per lasciare giocare i bambini in libertà oppure semplicemente per godersi la bella stagione, organizzare pranzi e cene all'aperto, grigliate con amici e familiari o realizzare una piacevole zona relax immersa nel verde. A completamento della proprietà troviamo un box doppio in larghezza, attualmente organizzato internamente come una dépendance, che rappresenta un ulteriore spazio accessorio della proprietà, anche le fotografie di questo ambiente verranno inserite prossimamente nell'annuncio. Una soluzione immobiliare che unisce la privacy e l'indipendenza di una villa, la comodità di un grande giardino privato e una posizione davvero favorevole, con la stazione ferroviaria a pochi minuti a piedi e Legnano facilmente raggiungibile. DA NON PERDERE PER CHI CERCA INDIPENDENZA, SPAZI ESTERNI E COMODITÀ NEGLI SPOSTAMENTI!"
+                },
+                "TestoBreve": {}
+              }
+            },
+            "Residenziale": {
+              "NrLivelli": {
+                "#text": "2"
+              },
+              "PianiEdificio": {
+                "#text": "2"
+              },
+              "NrCamereLetto": {
+                "#text": "1"
+              },
+              "NrAltreCamere": {
+                "#text": "1"
+              },
+              "NrBagni": {
+                "#text": "1"
+              },
+              "Cucina": {
+                "#text": "2"
+              },
+              "NrTerrazzi": {
+                "#text": "1"
+              },
+              "NrBalconi": {
+                "#text": "1"
+              },
+              "BoxAuto": {
+                "#text": "2"
+              },
+              "NrPostiAuto": {
+                "#text": "3"
+              },
+              "Cantina": {
+                "#text": "1"
+              },
+              "Taverna": {
+                "#text": "1"
+              },
+              "GiardinoPrivato": {
+                "#text": "1"
+              },
+              "Riscaldamento": {
+                "#text": "1"
+              },
+              "Arredamento": {
+                "#text": "255"
+              },
+              "AnnoCostruzione": {
+                "#text": "1960"
+              },
+              "TipoCostruzione": {
+                "#text": "3"
+              },
+              "StatoManutenzione": {
+                "#text": "2"
+              },
+              "StatoCostruzione": {
+                "#text": "2"
+              },
+              "EsposizioneInterna": {
+                "#text": "true"
+              },
+              "EsposizioneEsterna": {
+                "#text": "true"
+              },
+              "LeggeClasseEnergetica": {
+                "#text": "0"
+              },
+              "InAttesaClasseEnergetica": {
+                "#text": "true"
+              }
+            },
+            "Immagini": {
+              "Immagine": [
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821947",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/1/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:14:23"
+                  },
+                  "Titolo": {
+                    "#text": "Zona"
+                  },
+                  "Posizione": {
+                    "#text": "1"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821948",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/2/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:14:28"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "2"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821949",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/3/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:14:35"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "3"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821950",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/4/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:14:40"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "4"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821951",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/5/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:14:46"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "5"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821952",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/6/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:14:53"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "6"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821953",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/7/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:14:59"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "7"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821954",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/8/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:04"
+                  },
+                  "Titolo": {
+                    "#text": "Cortile interno"
+                  },
+                  "Posizione": {
+                    "#text": "8"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821955",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/9/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:13"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "9"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821956",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/10/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:20"
+                  },
+                  "Titolo": {
+                    "#text": "Giardino"
+                  },
+                  "Posizione": {
+                    "#text": "10"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821957",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/11/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:26"
+                  },
+                  "Titolo": {
+                    "#text": "Facciata"
+                  },
+                  "Posizione": {
+                    "#text": "11"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821958",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/12/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:32"
+                  },
+                  "Titolo": {
+                    "#text": "Terrazzo"
+                  },
+                  "Posizione": {
+                    "#text": "12"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821961",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/13/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:48"
+                  },
+                  "Titolo": {
+                    "#text": "Salone"
+                  },
+                  "Posizione": {
+                    "#text": "13"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821959",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/14/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:38"
+                  },
+                  "Titolo": {
+                    "#text": "Salone"
+                  },
+                  "Posizione": {
+                    "#text": "14"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821960",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/15/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:43"
+                  },
+                  "Titolo": {
+                    "#text": "Salone"
+                  },
+                  "Posizione": {
+                    "#text": "15"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821962",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/16/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:53"
+                  },
+                  "Titolo": {
+                    "#text": "Cucina"
+                  },
+                  "Posizione": {
+                    "#text": "16"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821963",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/17/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:15:59"
+                  },
+                  "Titolo": {
+                    "#text": "Cucina"
+                  },
+                  "Posizione": {
+                    "#text": "17"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821964",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/18/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:05"
+                  },
+                  "Titolo": {
+                    "#text": "Cucina"
+                  },
+                  "Posizione": {
+                    "#text": "18"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821965",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/19/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:09"
+                  },
+                  "Titolo": {
+                    "#text": "Bagno"
+                  },
+                  "Posizione": {
+                    "#text": "19"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821966",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/20/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:12"
+                  },
+                  "Titolo": {
+                    "#text": "Bagno"
+                  },
+                  "Posizione": {
+                    "#text": "20"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821967",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/21/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:18"
+                  },
+                  "Titolo": {
+                    "#text": "Bagno"
+                  },
+                  "Posizione": {
+                    "#text": "21"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821968",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/22/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:24"
+                  },
+                  "Titolo": {
+                    "#text": "Bagno"
+                  },
+                  "Posizione": {
+                    "#text": "22"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821969",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/23/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:29"
+                  },
+                  "Titolo": {
+                    "#text": "Salone"
+                  },
+                  "Posizione": {
+                    "#text": "23"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821970",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/24/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:35"
+                  },
+                  "Titolo": {
+                    "#text": "Camera da letto"
+                  },
+                  "Posizione": {
+                    "#text": "24"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821971",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/25/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:40"
+                  },
+                  "Titolo": {
+                    "#text": "Camera da letto"
+                  },
+                  "Posizione": {
+                    "#text": "25"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821972",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/133523184/26/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:16:46"
+                  },
+                  "Titolo": {
+                    "#text": "Camera da letto"
+                  },
+                  "Posizione": {
+                    "#text": "26"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821945",
+                    "Tipo": "P"
+                  },
+                  "URL": {
+                    "#text": "http://mediaserver.getrix.it/plan/136088600/print.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:26:26"
+                  },
+                  "Posizione": {
+                    "#text": "27"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "549821946",
+                    "Tipo": "P"
+                  },
+                  "URL": {
+                    "#text": "http://mediaserver.getrix.it/plan/136088602/print.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-10-14T00:26:28"
+                  },
+                  "Posizione": {
+                    "#text": "28"
                   }
                 }
               ]
@@ -61810,445 +62483,6 @@
                 }
               ]
             }
-          },
-          {
-            "@attributes": {
-              "IDImmobile": "193868922"
-            },
-            "CodiceNazione": {
-              "#text": "IT"
-            },
-            "CodiceComune": {
-              "#text": "015118"
-            },
-            "Comune": {
-              "#text": "Legnano"
-            },
-            "Zona": {
-              "#text": "Frati, San Martino"
-            },
-            "Strada": {
-              "@attributes": {
-                "IDStrada": "54"
-              },
-              "#text": "via"
-            },
-            "Indirizzo": {
-              "#text": "Santa Teresa del Bambin Gesú"
-            },
-            "Civico": {
-              "#text": "133"
-            },
-            "PubblicaCivico": {
-              "#text": "false"
-            },
-            "Cap": {
-              "#text": "20025"
-            },
-            "PubblicaIndirizzo": {
-              "#text": "true"
-            },
-            "Latitudine": {
-              "#text": "45.60760117"
-            },
-            "Longitudine": {
-              "#text": "8.92409992"
-            },
-            "Zoom": {
-              "#text": "12"
-            },
-            "PubblicaMappa": {
-              "#text": "true"
-            },
-            "Categoria": {
-              "#text": "1"
-            },
-            "Contratto": {
-              "#text": "A"
-            },
-            "Tipologia": {
-              "@attributes": {
-                "IDTipologia": "1"
-              },
-              "#text": "Appartamento"
-            },
-            "NrLocali": {
-              "#text": "2"
-            },
-            "Prezzo": {
-              "#text": "730.0000"
-            },
-            "TrattativaRiservata": {
-              "#text": "false"
-            },
-            "MQSuperficie": {
-              "#text": "75"
-            },
-            "Riferimento": {
-              "#text": "AFFTERESA"
-            },
-            "SpeseMensili": {
-              "#text": "70.0000"
-            },
-            "TipoSpese": {
-              "#text": "0"
-            },
-            "TipoProprieta": {
-              "#text": "1"
-            },
-            "DataInserimento": {
-              "#text": "2026-11-27T11:33:12"
-            },
-            "DataModifica": {
-              "#text": "2026-11-27T17:41:12"
-            },
-            "Descrizioni": {
-              "Descrizione": [
-                {
-                  "@attributes": {
-                    "Lingua": "IT"
-                  },
-                  "Titolo": {
-                    "#text": "BILOCALE ARREDATO IN ELEGANTE RESIDENCE IMMERSO NEL VERDE!!!"
-                  },
-                  "Testo": {
-                    "#text": "PER APPUNTAMENTI O MAGGIORI INFORMAZIONI SCRIVERE SU WHATSAPP ALESSANDRO N. 329.4125299. LEGNANO (MI) Residence Quadrifoglio - PERSONE REFERENZIATE CON REDDITI DIMOSTRABILI. In un elegante contesto residenziale, circondato dal verde e situato in posizione strategica, proponiamo in locazione un grazioso bilocale, posto al terzo ed ultimo piano con ascensore. Soluzione completamente arredata. L’appartamento rappresenta la soluzione ideale per chi desidera vivere in un ambiente tranquillo, curato e riservato, senza rinunciare alla comodità dei principali collegamenti. La posizione è particolarmente interessante: di fronte alle scuole Manzoni e a pochi minuti dall’imbocco autostradale, ideale per chi necessita di spostarsi quotidianamente per lavoro. L’immobile è disponibile da subito. Riscaldamento autonomo con basse spese condominiali. Si affitta esclusivamente a single o coppie, senza animali domestici. È richiesta la dimostrazione di un reddito adeguato e documentabile. PER APPUNTAMENTI O MAGGIORI INFORMAZIONI SCRIVERE SU WHATSAPP ALESSANDRO N. 329.4125299."
-                  },
-                  "TestoBreve": {}
-                },
-                {
-                  "@attributes": {
-                    "Lingua": "RU"
-                  },
-                  "Titolo": {},
-                  "Testo": {
-                    "#text": "ДЛЯ ЗАПИСИ НА ПРОСМОТР ИЛИ ПОЛУЧЕНИЯ ДОПОЛНИТЕЛЬНОЙ ИНФОРМАЦИИ НАПИШИТЕ АЛЕССАНДРО В WHATSAPP: 329.4125299. Леньяно (провинция Милан), жилой комплекс Residence Quadrifoglio — ТОЛЬКО ДЛЯ АРЕНДАТОРОВ С ПОДТВЕРЖДЁННЫМ ДОХОДОМ. В элегантном жилом комплексе, окружённом зеленью и расположенном в стратегически удобном месте, предлагаем в аренду уютную двухкомнатную квартиру на третьем, последнем этаже дома с лифтом. Квартира полностью меблирована. Это идеальный вариант для тех, кто хочет жить в спокойной, ухоженной и уединённой обстановке, не отказываясь от удобного доступа к основным транспортным магистралям. Расположение особенно выгодное: напротив школ имени Мандзони и в нескольких минутах от въезда на автомагистраль — удобно для тех, кому ежедневно нужно ездить на работу. Квартира свободна для заселения. Автономное отопление, низкие расходы на содержание дома. Сдаётся только одному человеку или паре, без домашних животных. Необходимо подтвердить наличие достаточного дохода документами. ДЛЯ ЗАПИСИ НА ПРОСМОТР ИЛИ ПОЛУЧЕНИЯ ДОПОЛНИТЕЛЬНОЙ ИНФОРМАЦИИ НАПИШИТЕ АЛЕССАНДРО В WHATSAPP: 329.4125299.--45a9920aadc37d734478c402f3400358!"
-                  },
-                  "TestoBreve": {}
-                }
-              ]
-            },
-            "Residenziale": {
-              "StatoImmobile": {
-                "#text": "1"
-              },
-              "NrLivelli": {
-                "#text": "1"
-              },
-              "Piano": {
-                "#text": "3"
-              },
-              "PianiEdificio": {
-                "#text": "3"
-              },
-              "NrCamereLetto": {
-                "#text": "1"
-              },
-              "NrAltreCamere": {
-                "#text": "1"
-              },
-              "NrBagni": {
-                "#text": "1"
-              },
-              "Cucina": {
-                "#text": "6"
-              },
-              "NrTerrazzi": {
-                "#text": "1"
-              },
-              "NrAscensori": {
-                "#text": "1"
-              },
-              "BoxAuto": {
-                "#text": "1"
-              },
-              "GiardinoCondominiale": {
-                "#text": "true"
-              },
-              "Riscaldamento": {
-                "#text": "1"
-              },
-              "Arredamento": {
-                "#text": "2"
-              },
-              "CategoriaCatastale": {
-                "#text": "A/3"
-              },
-              "AnnoCostruzione": {
-                "#text": "2009"
-              },
-              "TipoCostruzione": {
-                "#text": "3"
-              },
-              "StatoManutenzione": {
-                "#text": "6"
-              },
-              "StatoCostruzione": {
-                "#text": "6"
-              },
-              "CancelloElettrico": {
-                "#text": "true"
-              },
-              "FibraOttica": {
-                "#text": "true"
-              },
-              "PortaBlindata": {
-                "#text": "true"
-              },
-              "ImpiantoTV": {
-                "#text": "1"
-              },
-              "InfissiEsterni": {
-                "#text": "5"
-              },
-              "EsposizioneEsterna": {
-                "#text": "true"
-              },
-              "LeggeClasseEnergetica": {
-                "#text": "0"
-              },
-              "ClasseEnergetica": {
-                "#text": "D"
-              },
-              "IPE": {
-                "#text": "118.00"
-              }
-            },
-            "Immagini": {
-              "Immagine": [
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785161",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/1/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:53"
-                  },
-                  "Titolo": {
-                    "#text": "Terrazzo"
-                  },
-                  "Posizione": {
-                    "#text": "1"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785168",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/2/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:35:06"
-                  },
-                  "Titolo": {
-                    "#text": "Altro"
-                  },
-                  "Posizione": {
-                    "#text": "2"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785166",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/3/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:57"
-                  },
-                  "Titolo": {
-                    "#text": "Facciata"
-                  },
-                  "Posizione": {
-                    "#text": "3"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785165",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/4/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:56"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "4"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785164",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/5/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:55"
-                  },
-                  "Titolo": {
-                    "#text": "Cucina"
-                  },
-                  "Posizione": {
-                    "#text": "5"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785163",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/6/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:55"
-                  },
-                  "Titolo": {
-                    "#text": "Corridoio"
-                  },
-                  "Posizione": {
-                    "#text": "6"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785167",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/7/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:58"
-                  },
-                  "Titolo": {
-                    "#text": "Ripostiglio"
-                  },
-                  "Posizione": {
-                    "#text": "7"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785162",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/8/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:54"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "8"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785159",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/9/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:51"
-                  },
-                  "Titolo": {
-                    "#text": "Bagno"
-                  },
-                  "Posizione": {
-                    "#text": "9"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785160",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/10/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:52"
-                  },
-                  "Titolo": {
-                    "#text": "Box auto"
-                  },
-                  "Posizione": {
-                    "#text": "10"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785158",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/11/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:33:50"
-                  },
-                  "Titolo": {
-                    "#text": "Facciata"
-                  },
-                  "Posizione": {
-                    "#text": "11"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785169",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135126017/12/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:35:13"
-                  },
-                  "Titolo": {
-                    "#text": "Altro"
-                  },
-                  "Posizione": {
-                    "#text": "12"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "559785157",
-                    "Tipo": "P"
-                  },
-                  "URL": {
-                    "#text": "http://mediaserver.getrix.it/plan/138917327/print.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-11-27T10:34:38"
-                  },
-                  "Posizione": {
-                    "#text": "13"
-                  }
-                }
-              ]
-            }
           }
         ]
       }
@@ -65454,529 +65688,6 @@
                   },
                   "Posizione": {
                     "#text": "10"
-                  }
-                }
-              ]
-            }
-          },
-          {
-            "@attributes": {
-              "IDImmobile": "193606020"
-            },
-            "CodiceNazione": {
-              "#text": "IT"
-            },
-            "CodiceComune": {
-              "#text": "015168"
-            },
-            "Comune": {
-              "#text": "Parabiago"
-            },
-            "Zona": {
-              "#text": "Centro"
-            },
-            "Strada": {
-              "@attributes": {
-                "IDStrada": "54"
-              },
-              "#text": "via"
-            },
-            "Indirizzo": {
-              "#text": "Luchino Visconti"
-            },
-            "PubblicaCivico": {
-              "#text": "false"
-            },
-            "Cap": {
-              "#text": "20015"
-            },
-            "PubblicaIndirizzo": {
-              "#text": "true"
-            },
-            "Latitudine": {
-              "#text": "45.56110001"
-            },
-            "Longitudine": {
-              "#text": "8.95800018"
-            },
-            "Zoom": {
-              "#text": "12"
-            },
-            "PubblicaMappa": {
-              "#text": "true"
-            },
-            "Categoria": {
-              "#text": "1"
-            },
-            "Contratto": {
-              "#text": "V"
-            },
-            "Tipologia": {
-              "@attributes": {
-                "IDTipologia": "1"
-              },
-              "#text": "Appartamento"
-            },
-            "NrLocali": {
-              "#text": "3"
-            },
-            "Prezzo": {
-              "#text": "175000.0000"
-            },
-            "TrattativaRiservata": {
-              "#text": "false"
-            },
-            "MQSuperficie": {
-              "#text": "92"
-            },
-            "Riferimento": {
-              "#text": "Flaviana - Trilocale ristrutturato"
-            },
-            "SpeseMensili": {
-              "#text": "130.0000"
-            },
-            "TipoSpese": {
-              "#text": "0"
-            },
-            "TipoProprieta": {
-              "#text": "1"
-            },
-            "DataInserimento": {
-              "#text": "2024-01-29T19:47:15"
-            },
-            "DataModifica": {
-              "#text": "2026-01-21T11:50:10"
-            },
-            "Descrizioni": {
-              "Descrizione": {
-                "@attributes": {
-                  "Lingua": "IT"
-                },
-                "Titolo": {
-                  "#text": "TRILOCALE RISTRUTTURATO - VIA VISCONTI - PARABIAGO"
-                },
-                "Testo": {
-                  "#text": "Per informazioni contattare FLAVIANA presso IMMOBILIARE MARSON SAN GIORGIO SU LEGNANO ai numeri 329.0927835 oppure 0331.410300 PARABIAGO - In palazzina con poche unità abitativa proponiamo appartamento al terzo piano senza ascensore così composto: soggiorno con cucina a vista, due ampie camere, bagno e cantina. Possibilità di acquisto di parte dell'arredo. L'appartamento è dotato di impianto aria calda/fredda. L'immobile si presenta in ottime condizioni, ristrutturato nel 2016. Da vedere! Per informazioni contattare FLAVIANA presso IMMOBILIARE MARSON SAN GIORGIO SU LEGNANO ai numeri 329.0927835 oppure 0331.410300"
-                },
-                "TestoBreve": {}
-              }
-            },
-            "Residenziale": {
-              "NrLivelli": {
-                "#text": "1"
-              },
-              "Piano": {
-                "#text": "3"
-              },
-              "PianiEdificio": {
-                "#text": "3"
-              },
-              "NrCamereLetto": {
-                "#text": "2"
-              },
-              "NrAltreCamere": {
-                "#text": "1"
-              },
-              "NrBagni": {
-                "#text": "1"
-              },
-              "Cucina": {
-                "#text": "6"
-              },
-              "NrBalconi": {
-                "#text": "1"
-              },
-              "BoxAuto": {
-                "#text": "255"
-              },
-              "Cantina": {
-                "#text": "1"
-              },
-              "GiardinoPrivato": {
-                "#text": "2"
-              },
-              "Riscaldamento": {
-                "#text": "2"
-              },
-              "Arredamento": {
-                "#text": "255"
-              },
-              "CategoriaCatastale": {
-                "#text": "A/3"
-              },
-              "AnnoCostruzione": {
-                "#text": "1980"
-              },
-              "TipoCostruzione": {
-                "#text": "3"
-              },
-              "StatoManutenzione": {
-                "#text": "6"
-              },
-              "StatoCostruzione": {
-                "#text": "6"
-              },
-              "PortaBlindata": {
-                "#text": "true"
-              },
-              "InfissiEsterni": {
-                "#text": "2"
-              },
-              "EsposizioneInterna": {
-                "#text": "true"
-              },
-              "EsposizioneEsterna": {
-                "#text": "true"
-              },
-              "LeggeClasseEnergetica": {
-                "#text": "0"
-              },
-              "InAttesaClasseEnergetica": {
-                "#text": "true"
-              }
-            },
-            "Immagini": {
-              "Immagine": [
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112469",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/1/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:12"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "1"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112468",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/2/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:11"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "2"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112470",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/3/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:13"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "3"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112472",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/4/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:15"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "4"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112473",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/5/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:16"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "5"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112467",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/6/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:10"
-                  },
-                  "Titolo": {
-                    "#text": "Cucina"
-                  },
-                  "Posizione": {
-                    "#text": "6"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112461",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/7/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:04"
-                  },
-                  "Titolo": {
-                    "#text": "Bagno"
-                  },
-                  "Posizione": {
-                    "#text": "7"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112460",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/8/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:02"
-                  },
-                  "Titolo": {
-                    "#text": "Bagno"
-                  },
-                  "Posizione": {
-                    "#text": "8"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112463",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/9/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:05"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "9"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112464",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/10/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:07"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "10"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112462",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/11/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:04"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "11"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112466",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/12/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:09"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "12"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112455",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/13/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:47:56"
-                  },
-                  "Titolo": {
-                    "#text": "Facciata"
-                  },
-                  "Posizione": {
-                    "#text": "13"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112471",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/14/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:14"
-                  },
-                  "Titolo": {
-                    "#text": "Interno appartamento"
-                  },
-                  "Posizione": {
-                    "#text": "14"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112459",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/15/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:01"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "15"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112465",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/16/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:08"
-                  },
-                  "Titolo": {
-                    "#text": "Interno appartamento"
-                  },
-                  "Posizione": {
-                    "#text": "16"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112458",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/17/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:48:00"
-                  },
-                  "Titolo": {
-                    "#text": "Interno appartamento"
-                  },
-                  "Posizione": {
-                    "#text": "17"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112456",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/18/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:47:57"
-                  },
-                  "Titolo": {
-                    "#text": "Cucina"
-                  },
-                  "Posizione": {
-                    "#text": "18"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "423112457",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/109016459/19/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2024-01-29T18:47:58"
-                  },
-                  "Titolo": {
-                    "#text": "Cucina"
-                  },
-                  "Posizione": {
-                    "#text": "19"
                   }
                 }
               ]
@@ -148296,7 +148007,7 @@
               "#text": "2026-11-28T11:21:05"
             },
             "DataModifica": {
-              "#text": "2026-11-28T20:49:02"
+              "#text": "2026-11-30T11:09:08"
             },
             "Descrizioni": {
               "Descrizione": {
@@ -148321,17 +148032,17 @@
               "Immagine": [
                 {
                   "@attributes": {
-                    "IDImmagine": "560034298",
+                    "IDImmagine": "560148746",
                     "Tipo": "F"
                   },
                   "URL": {
                     "#text": "https://res.getrix.it/media/ad/135152987/1/m.jpg"
                   },
                   "DataModifica": {
-                    "#text": "2026-11-28T10:26:56"
+                    "#text": "2026-11-30T11:08:43"
                   },
                   "Titolo": {
-                    "#text": "Zona"
+                    "#text": "Mappa"
                   },
                   "Posizione": {
                     "#text": "1"
@@ -148339,14 +148050,14 @@
                 },
                 {
                   "@attributes": {
-                    "IDImmagine": "560034299",
+                    "IDImmagine": "560034298",
                     "Tipo": "F"
                   },
                   "URL": {
                     "#text": "https://res.getrix.it/media/ad/135152987/2/m.jpg"
                   },
                   "DataModifica": {
-                    "#text": "2026-11-28T10:27:28"
+                    "#text": "2026-11-28T10:26:56"
                   },
                   "Titolo": {
                     "#text": "Zona"
@@ -148357,11 +148068,29 @@
                 },
                 {
                   "@attributes": {
-                    "IDImmagine": "560034300",
+                    "IDImmagine": "560034299",
                     "Tipo": "F"
                   },
                   "URL": {
                     "#text": "https://res.getrix.it/media/ad/135152987/3/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-11-28T10:27:28"
+                  },
+                  "Titolo": {
+                    "#text": "Zona"
+                  },
+                  "Posizione": {
+                    "#text": "3"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "560034300",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135152987/4/m.jpg"
                   },
                   "DataModifica": {
                     "#text": "2026-11-28T10:27:48"
@@ -148370,7 +148099,7 @@
                     "#text": "Terreno"
                   },
                   "Posizione": {
-                    "#text": "3"
+                    "#text": "4"
                   }
                 },
                 {
@@ -148379,7 +148108,7 @@
                     "Tipo": "F"
                   },
                   "URL": {
-                    "#text": "https://res.getrix.it/media/ad/135152987/4/m.jpg"
+                    "#text": "https://res.getrix.it/media/ad/135152987/5/m.jpg"
                   },
                   "DataModifica": {
                     "#text": "2026-11-28T10:27:55"
@@ -148388,7 +148117,25 @@
                     "#text": "Terreno"
                   },
                   "Posizione": {
-                    "#text": "4"
+                    "#text": "5"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "560148745",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135152987/6/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-11-30T11:08:42"
+                  },
+                  "Titolo": {
+                    "#text": "Terreno"
+                  },
+                  "Posizione": {
+                    "#text": "6"
                   }
                 }
               ]
