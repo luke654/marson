@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:36:42.328655Z",
+  "generated_at": "2026-12-06T13:48:43.261924Z",
   "feeds": {
     "12C22AD2-7740-46E9-9676-C051C9C6D674.xml": {
       "source_url": "http://feed.getrix.it/xml/12C22AD2-7740-46E9-9676-C051C9C6D674.zip",
@@ -63320,12 +63320,203 @@
                   "DataModifica": {
                     "#text": "2026-12-04T17:06:51"
                   },
-                  "Titolo": {},
                   "Posizione": {
                     "#text": "10"
                   }
                 }
               ]
+            }
+          },
+          {
+            "@attributes": {
+              "IDImmobile": "193879682"
+            },
+            "CodiceNazione": {
+              "#text": "IT"
+            },
+            "CodiceComune": {
+              "#text": "015072"
+            },
+            "Comune": {
+              "#text": "Cerro Maggiore"
+            },
+            "Zona": {
+              "#text": "Centro"
+            },
+            "Strada": {
+              "@attributes": {
+                "IDStrada": "54"
+              },
+              "#text": "via"
+            },
+            "Indirizzo": {
+              "#text": "20 Settembre"
+            },
+            "Civico": {
+              "#text": "71"
+            },
+            "PubblicaCivico": {
+              "#text": "false"
+            },
+            "Cap": {
+              "#text": "20023"
+            },
+            "PubblicaIndirizzo": {
+              "#text": "true"
+            },
+            "Latitudine": {
+              "#text": "45.59370041"
+            },
+            "Longitudine": {
+              "#text": "8.95470047"
+            },
+            "Zoom": {
+              "#text": "12"
+            },
+            "PubblicaMappa": {
+              "#text": "true"
+            },
+            "Categoria": {
+              "#text": "1"
+            },
+            "Contratto": {
+              "#text": "V"
+            },
+            "Tipologia": {
+              "@attributes": {
+                "IDTipologia": "3"
+              },
+              "#text": "Villa"
+            },
+            "NrLocali": {
+              "#text": "4"
+            },
+            "Prezzo": {
+              "#text": "350000.0000"
+            },
+            "TrattativaRiservata": {
+              "#text": "false"
+            },
+            "MQSuperficie": {
+              "#text": "499"
+            },
+            "Riferimento": {
+              "#text": "CERROXXSETTEMBREDIMITRI"
+            },
+            "TipoSpese": {
+              "#text": "0"
+            },
+            "TipoProprieta": {
+              "#text": "1"
+            },
+            "DataInserimento": {
+              "#text": "2026-12-05T09:32:19"
+            },
+            "DataModifica": {
+              "#text": "2026-12-05T09:39:13"
+            },
+            "Descrizioni": {
+              "Descrizione": {
+                "@attributes": {
+                  "Lingua": "IT"
+                },
+                "Titolo": {
+                  "#text": "SOLUZIONE INDIPENDENTE CON ABITAZIONE E SPAZI COMMERCIALI"
+                },
+                "Testo": {
+                  "#text": "*CERRO MAGGIORE* Proponiamo in vendita un'interessante proprietà indipendente, caratterizzata da ampie superfici e da una configurazione particolarmente versatile, ideale per chi desidera coniugare abitazione e attività professionale oppure per chi è alla ricerca di un investimento immobiliare dalle molteplici possibilità di utilizzo. La proprietà si sviluppa su più livelli. Al piano terra si trova un ampio spazio commerciale di circa 100 mq, dotato di quattro vetrine fronte strada, che garantiscono visibilità e accessibilità. A servizio dell'attività sono presenti ulteriori locali destinati a deposito e laboratorio, per una superficie complessiva di circa 80 mq, particolarmente funzionali per attività artigianali, professionali o commerciali. Il piano primo ospita un appartamento di generosa metratura, di circa 140 mq, recentemente ristrutturato. Gli ambienti comprendono un accogliente soggiorno impreziosito dal camino, una cucina abitabile, tre camere da letto, un ripostiglio e due bagni finestrati. La zona giorno si apre su un piacevole terrazzo di circa 45 mq, uno spazio esterno ideale per vivere momenti di relax e convivialità. Completa la parte abitativa un ampio locale sottotetto di circa 200 mq, attualmente da rifinire, che offre interessanti possibilità di personalizzazione e valorizzazione, anche in funzione delle proprie esigenze abitative o progettuali. All'esterno la proprietà dispone di un'area di pertinenza di circa 200 mq, oltre a ulteriori 300 mq di terreno, elementi che contribuiscono ad accrescere la fruibilità e il potenziale dell'intera soluzione. È inoltre presente un box doppio in larghezza. Una proposta immobiliare non comune, che si distingue per la possibilità di concentrare in un'unica proprietà abitazione, attività lavorativa e spazi accessori, con interessanti prospettive anche in ottica di investimento o valorizzazione futura."
+                },
+                "TestoBreve": {}
+              }
+            },
+            "Residenziale": {
+              "NrLivelli": {
+                "#text": "2"
+              },
+              "PianiEdificio": {
+                "#text": "2"
+              },
+              "NrCamereLetto": {
+                "#text": "3"
+              },
+              "NrAltreCamere": {
+                "#text": "1"
+              },
+              "NrBagni": {
+                "#text": "3"
+              },
+              "Cucina": {
+                "#text": "1"
+              },
+              "NrTerrazzi": {
+                "#text": "1"
+              },
+              "NrBalconi": {
+                "#text": "1"
+              },
+              "BoxAuto": {
+                "#text": "2"
+              },
+              "NrPostiAuto": {
+                "#text": "2"
+              },
+              "Cantina": {
+                "#text": "1"
+              },
+              "Mansarda": {
+                "#text": "1"
+              },
+              "GiardinoPrivato": {
+                "#text": "1"
+              },
+              "Riscaldamento": {
+                "#text": "1"
+              },
+              "CategoriaCatastale": {
+                "#text": "A/3"
+              },
+              "AnnoCostruzione": {
+                "#text": "1990"
+              },
+              "TipoCostruzione": {
+                "#text": "4"
+              },
+              "StatoManutenzione": {
+                "#text": "6"
+              },
+              "StatoCostruzione": {
+                "#text": "6"
+              },
+              "CancelloElettrico": {
+                "#text": "true"
+              },
+              "Caminetto": {
+                "#text": "true"
+              },
+              "FibraOttica": {
+                "#text": "true"
+              },
+              "PortaBlindata": {
+                "#text": "true"
+              },
+              "ImpiantoSatellitare": {
+                "#text": "2"
+              },
+              "InfissiEsterni": {
+                "#text": "5"
+              },
+              "EsposizioneInterna": {
+                "#text": "true"
+              },
+              "EsposizioneEsterna": {
+                "#text": "true"
+              },
+              "LeggeClasseEnergetica": {
+                "#text": "0"
+              },
+              "InAttesaClasseEnergetica": {
+                "#text": "true"
+              }
             }
           }
         ]
