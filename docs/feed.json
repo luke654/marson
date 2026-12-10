@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:12:16.236161Z",
+  "generated_at": "2026-12-10T19:59:12.159136Z",
   "feeds": {
     "12C22AD2-7740-46E9-9676-C051C9C6D674.xml": {
       "source_url": "http://feed.getrix.it/xml/12C22AD2-7740-46E9-9676-C051C9C6D674.zip",
@@ -3265,6 +3265,235 @@
                   },
                   "Posizione": {
                     "#text": "9"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@attributes": {
+              "IDImmobile": "193880980"
+            },
+            "CodiceNazione": {
+              "#text": "IT"
+            },
+            "CodiceComune": {
+              "#text": "012042"
+            },
+            "Comune": {
+              "#text": "Castellanza"
+            },
+            "Strada": {
+              "@attributes": {
+                "IDStrada": "54"
+              },
+              "#text": "via"
+            },
+            "Indirizzo": {
+              "#text": "Eugenio Cantoni"
+            },
+            "PubblicaCivico": {
+              "#text": "false"
+            },
+            "Cap": {
+              "#text": "21053"
+            },
+            "PubblicaIndirizzo": {
+              "#text": "false"
+            },
+            "Latitudine": {
+              "#text": "45.60919952"
+            },
+            "Longitudine": {
+              "#text": "8.89929962"
+            },
+            "Zoom": {
+              "#text": "12"
+            },
+            "PubblicaMappa": {
+              "#text": "false"
+            },
+            "Categoria": {
+              "#text": "3"
+            },
+            "Contratto": {
+              "#text": "V"
+            },
+            "Tipologia": {
+              "@attributes": {
+                "IDTipologia": "34"
+              },
+              "#text": "Ristorante"
+            },
+            "NrLocali": {
+              "#text": "2"
+            },
+            "Prezzo": {
+              "#text": "120000.0000"
+            },
+            "TrattativaRiservata": {
+              "#text": "true"
+            },
+            "MQSuperficie": {
+              "#text": "170"
+            },
+            "TipoSpese": {
+              "#text": "0"
+            },
+            "DataInserimento": {
+              "#text": "2026-12-09T18:03:35"
+            },
+            "DataModifica": {
+              "#text": "2026-12-09T17:05:01"
+            },
+            "Descrizioni": {
+              "Descrizione": {
+                "@attributes": {
+                  "Lingua": "IT"
+                },
+                "Titolo": {
+                  "#text": "CEDESI RISTORANTE PIZZERIA A CASTELLANZA (VA) – OTTIMA OPPOR"
+                },
+                "Testo": {
+                  "#text": "Importante opportunità imprenditoriale: cedesi attività di ristorante pizzeria in posizione strategica a Castellanza. Locale accogliente e funzionale, con circa 45 posti a sedere, già avviato e con ottimo fatturato. L'attività dispone di una clientela consolidata e rappresenta un'interessante opportunità per chi desidera investire nel settore della ristorazione senza partire da zero. PUNTI DI FORZA: Posizione strategica. Ottimo fatturato. Circa 45 posti a sedere. Affitto particolarmente contenuto. Attività già avviata. Interessanti margini di sviluppo. Un'occasione ideale per professionisti della ristorazione o imprenditori alla ricerca di un'attività con ottime potenzialità e costi di gestione contenuti. CESSIONE PER MOTIVI PERSONALI. Prezzo e ulteriori informazioni in sede privata. Solo realmente interessati. Trattativa riservata."
+                },
+                "TestoBreve": {}
+              }
+            },
+            "Attivita": {
+              "Riscaldamento": {
+                "#text": "1"
+              },
+              "PianiEdificio": {
+                "#text": "2"
+              }
+            },
+            "Immagini": {
+              "Immagine": [
+                {
+                  "@attributes": {
+                    "IDImmagine": "562142288",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135491225/1/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-12-09T17:04:22"
+                  },
+                  "Titolo": {
+                    "#text": "Ufficio"
+                  },
+                  "Posizione": {
+                    "#text": "1"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "562142289",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135491225/2/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-12-09T17:04:28"
+                  },
+                  "Titolo": {
+                    "#text": "Cucina"
+                  },
+                  "Posizione": {
+                    "#text": "2"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "562142290",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135491225/3/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-12-09T17:04:33"
+                  },
+                  "Titolo": {
+                    "#text": "Interno non residenziale"
+                  },
+                  "Posizione": {
+                    "#text": "3"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "562142291",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135491225/4/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-12-09T17:04:38"
+                  },
+                  "Titolo": {
+                    "#text": "Cucina"
+                  },
+                  "Posizione": {
+                    "#text": "4"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "562142292",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135491225/5/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-12-09T17:04:44"
+                  },
+                  "Titolo": {
+                    "#text": "Interno non residenziale"
+                  },
+                  "Posizione": {
+                    "#text": "5"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "562142293",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135491225/6/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-12-09T17:04:50"
+                  },
+                  "Titolo": {
+                    "#text": "Facciata"
+                  },
+                  "Posizione": {
+                    "#text": "6"
+                  }
+                },
+                {
+                  "@attributes": {
+                    "IDImmagine": "562142294",
+                    "Tipo": "F"
+                  },
+                  "URL": {
+                    "#text": "https://res.getrix.it/media/ad/135491225/7/m.jpg"
+                  },
+                  "DataModifica": {
+                    "#text": "2026-12-09T17:04:57"
+                  },
+                  "Titolo": {
+                    "#text": "Cantina"
+                  },
+                  "Posizione": {
+                    "#text": "7"
                   }
                 }
               ]
@@ -19311,18 +19540,30 @@
               "#text": "2026-06-23T13:58:50"
             },
             "Descrizioni": {
-              "Descrizione": {
-                "@attributes": {
-                  "Lingua": "IT"
+              "Descrizione": [
+                {
+                  "@attributes": {
+                    "Lingua": "EN"
+                  },
+                  "Titolo": {},
+                  "Testo": {
+                    "#text": "In a strategic, well-served location in Parabiago, on Via Mameli, we are offering for sale an attractive building plot of approximately 2,000 sq m, ideal for property developers, construction companies and investors seeking a project with significant potential. The property comprises a large rectangular plot currently occupied by an existing building. However, the real value of this opportunity lies in the land’s substantial development capacity, which allows for the construction of a sizeable residential project. The site is suitable for the development of multiple homes, detached villas, semi-detached villas or apartment buildings, with the opportunity to make the most of the available building volume. The plot’s layout, excellent exposure and residential setting make this a particularly appealing proposition for anyone looking to develop a high-quality property project. The area is valued for its peaceful atmosphere and the availability of all essential amenities. Schools, supermarkets, shops, pharmacies and local businesses are all within easy reach, as are the town centre and railway station, which offers direct connections to Milan and the main neighbouring towns. A rare opportunity for anyone seeking land with substantial development potential in one of the area’s most sought-after locations. For further information, planning documentation and details on the development potential, contact us on 335 1333080. Agenzia Immobiliare Marson Via Sempione 186 – San Vittore Olona (MI)--e51b2a2264217ae9965959dbe519f9b1!"
+                  },
+                  "TestoBreve": {}
                 },
-                "Titolo": {
-                  "#text": "TERRENO EDIFICABILE DI MQ 2000 CON VILLETTA."
-                },
-                "Testo": {
-                  "#text": "In posizione strategica e ben servita di Parabiago, in Via Mameli, proponiamo in vendita un’interessante area edificabile di ca. 2.000 mq, ideale per operatori immobiliari, imprese di costruzione e investitori alla ricerca di un intervento ad elevato potenziale. La proprietà comprende un lotto rettangolare di ampie dimensioni sul quale insiste attualmente un fabbricato esistente, ma il vero valore dell’operazione è rappresentato dall’importante capacità edificatoria del terreno, che consente lo sviluppo di un progetto residenziale di significativa consistenza. L’area si presta alla realizzazione di più unità abitative, ville singole, ville bifamiliari o condomini, con la possibilità di valorizzare al meglio la volumetria disponibile. La conformazione del lotto, l’ottima esposizione e il contesto residenziale rendono questa proposta particolarmente interessante per chi desidera sviluppare un intervento immobiliare di qualità. La zona è apprezzata per la tranquillità e per la presenza di tutti i principali servizi: scuole, supermercati, negozi, farmacie e attività di quartiere sono facilmente raggiungibili, così come il centro cittadino e la stazione ferroviaria, che garantisce collegamenti diretti con Milano e i principali comuni limitrofi. Un’opportunità rara per chi è alla ricerca di un terreno con elevata volumetria edificabile in una delle aree più richieste del territorio. Per maggiori informazioni, documentazione urbanistica e approfondimenti sulle potenzialità edificatorie, contattaci al 335 1333080. Agenzia Immobiliare Marson Via Sempione 186 – San Vittore Olona (MI)"
-                },
-                "TestoBreve": {}
-              }
+                {
+                  "@attributes": {
+                    "Lingua": "IT"
+                  },
+                  "Titolo": {
+                    "#text": "TERRENO EDIFICABILE DI MQ 2000 CON VILLETTA."
+                  },
+                  "Testo": {
+                    "#text": "In posizione strategica e ben servita di Parabiago, in Via Mameli, proponiamo in vendita un’interessante area edificabile di ca. 2.000 mq, ideale per operatori immobiliari, imprese di costruzione e investitori alla ricerca di un intervento ad elevato potenziale. La proprietà comprende un lotto rettangolare di ampie dimensioni sul quale insiste attualmente un fabbricato esistente, ma il vero valore dell’operazione è rappresentato dall’importante capacità edificatoria del terreno, che consente lo sviluppo di un progetto residenziale di significativa consistenza. L’area si presta alla realizzazione di più unità abitative, ville singole, ville bifamiliari o condomini, con la possibilità di valorizzare al meglio la volumetria disponibile. La conformazione del lotto, l’ottima esposizione e il contesto residenziale rendono questa proposta particolarmente interessante per chi desidera sviluppare un intervento immobiliare di qualità. La zona è apprezzata per la tranquillità e per la presenza di tutti i principali servizi: scuole, supermercati, negozi, farmacie e attività di quartiere sono facilmente raggiungibili, così come il centro cittadino e la stazione ferroviaria, che garantisce collegamenti diretti con Milano e i principali comuni limitrofi. Un’opportunità rara per chi è alla ricerca di un terreno con elevata volumetria edificabile in una delle aree più richieste del territorio. Per maggiori informazioni, documentazione urbanistica e approfondimenti sulle potenzialità edificatorie, contattaci al 335 1333080. Agenzia Immobiliare Marson Via Sempione 186 – San Vittore Olona (MI)"
+                  },
+                  "TestoBreve": {}
+                }
+              ]
             },
             "Residenziale": {
               "StatoImmobile": {
@@ -26966,18 +27207,30 @@
               "#text": "2026-04-17T15:53:02"
             },
             "Descrizioni": {
-              "Descrizione": {
-                "@attributes": {
-                  "Lingua": "IT"
+              "Descrizione": [
+                {
+                  "@attributes": {
+                    "Lingua": "EN"
+                  },
+                  "Titolo": {},
+                  "Testo": {
+                    "#text": "In Legnano, in a convenient, well-served location, we are offering for sale a detached villa ideal for families seeking spacious rooms, privacy and practicality. Built in the 1990s and maintained in excellent condition, the property is arranged over a main floor and a large basement, with bright, well-organised spaces. The villa is surrounded by a private garden with an automatic irrigation system, perfect for enjoying the outdoors, for children to play, or for family lunches and dinners. The main floor features a spacious, bright living room, a kitchen with direct access to the terrace and garden, and a separate sleeping area comprising three bedrooms and two bathrooms. The basement is a significant added bonus: it includes a spacious tavern-style room with a fireplace, ideal as a relaxation area or for entertaining, as well as a second kitchen, utility rooms suitable for storage, a laundry room and a cellar. The home features quality finishes and modern comforts, including double-glazed windows, aluminium shutters with security grilles, an alarm system and independent methane-gas heating with a recently replaced condensing boiler. The property is completed by a large garage, automatic gates and paved outdoor areas offering parking for several vehicles. The location is one of its key strengths: supermarkets, schools, pharmacies, restaurants and public transport stops are all nearby. Connections to Milan, Varese, Rho Fiera and Malpensa Airport are quick and convenient, as is access to green spaces and cycle paths. This property is ideal for anyone seeking independence, space and convenience.--bff9f5be634886b7ce4733809bd270d4!"
+                  },
+                  "TestoBreve": {}
                 },
-                "Titolo": {
-                  "#text": "OTTIMA VILLA IN VENDITA CON GIARDINO! BOX AUTO."
-                },
-                "Testo": {
-                  "#text": "A Legnano, in posizione comoda e ben servita, proponiamo in vendita una villa indipendente ideale per famiglie che desiderano ambienti ampi, privacy e funzionalità. Costruita negli anni 90 è mantenuta in ottime condizioni la proprietà si sviluppa su un livello principale oltre a un ampio piano seminterrato, con spazi luminosi e ben organizzati. La villa è circondata da un giardino privato dotato di impianto di irrigazione automatizzato, perfetto per momenti all'aperto, per i bambini o per pranzi e cene in famiglia. Il piano principale accoglie un ampio soggiorno luminoso, una cucina abitabile con accesso diretto al terrazzo e al giardino, una zona notte ben separata composta da tre camere da letto e due bagni. Il piano seminterrato rappresenta un'importante valore aggiunto: una spaziosa taverna con camino, ideale come zona relax o spazio per momenti conviviali, oltre a una cucina secondaria, locali accessori adibiti a ripostiglio o magazzino, lavanderia e una cantina. La casa è dotata di finiture di qualità e comfort moderni, tra cui infissi in doppio vetro persiane in alluminio con grate di sicurezza, sistema di allarme e riscaldamento autonomo a metano con caldaia a condensazione recentemente sostituita. Completano la proprietà un ampio box auto cancelli automatici e spazi esterni pavimentati che consentono il parcheggio di più veicoli. La posizione rappresenta uno dei punti di forza: nelle immediate vicinanze si trovano supermercati, scuole, farmacie, ristoranti e fermate dei mezzi pubblici. I collegamenti con Milano, Varese, Rho fiera e l'aeroporto di Malpensa sono rapidi e comodi, così come l'accesso ad aree verdi e percorsi ciclabili. Questa soluzione è ideale per chi cerca indipendenza spazio e comodità."
-                },
-                "TestoBreve": {}
-              }
+                {
+                  "@attributes": {
+                    "Lingua": "IT"
+                  },
+                  "Titolo": {
+                    "#text": "OTTIMA VILLA IN VENDITA CON GIARDINO! BOX AUTO."
+                  },
+                  "Testo": {
+                    "#text": "A Legnano, in posizione comoda e ben servita, proponiamo in vendita una villa indipendente ideale per famiglie che desiderano ambienti ampi, privacy e funzionalità. Costruita negli anni 90 è mantenuta in ottime condizioni la proprietà si sviluppa su un livello principale oltre a un ampio piano seminterrato, con spazi luminosi e ben organizzati. La villa è circondata da un giardino privato dotato di impianto di irrigazione automatizzato, perfetto per momenti all'aperto, per i bambini o per pranzi e cene in famiglia. Il piano principale accoglie un ampio soggiorno luminoso, una cucina abitabile con accesso diretto al terrazzo e al giardino, una zona notte ben separata composta da tre camere da letto e due bagni. Il piano seminterrato rappresenta un'importante valore aggiunto: una spaziosa taverna con camino, ideale come zona relax o spazio per momenti conviviali, oltre a una cucina secondaria, locali accessori adibiti a ripostiglio o magazzino, lavanderia e una cantina. La casa è dotata di finiture di qualità e comfort moderni, tra cui infissi in doppio vetro persiane in alluminio con grate di sicurezza, sistema di allarme e riscaldamento autonomo a metano con caldaia a condensazione recentemente sostituita. Completano la proprietà un ampio box auto cancelli automatici e spazi esterni pavimentati che consentono il parcheggio di più veicoli. La posizione rappresenta uno dei punti di forza: nelle immediate vicinanze si trovano supermercati, scuole, farmacie, ristoranti e fermate dei mezzi pubblici. I collegamenti con Milano, Varese, Rho fiera e l'aeroporto di Malpensa sono rapidi e comodi, così come l'accesso ad aree verdi e percorsi ciclabili. Questa soluzione è ideale per chi cerca indipendenza spazio e comodità."
+                  },
+                  "TestoBreve": {}
+                }
+              ]
             },
             "Residenziale": {
               "StatoImmobile": {
@@ -47726,7 +47979,7 @@
               "#text": "2026-09-10T12:19:07"
             },
             "DataModifica": {
-              "#text": "2026-12-04T17:44:24"
+              "#text": "2026-12-09T11:47:36"
             },
             "Descrizioni": {
               "Descrizione": {
@@ -52965,733 +53218,6 @@
           },
           {
             "@attributes": {
-              "IDImmobile": "193806334"
-            },
-            "CodiceNazione": {
-              "#text": "IT"
-            },
-            "CodiceComune": {
-              "#text": "015046"
-            },
-            "Comune": {
-              "#text": "Canegrate"
-            },
-            "Strada": {
-              "@attributes": {
-                "IDStrada": "54"
-              },
-              "#text": "via"
-            },
-            "Indirizzo": {
-              "#text": "Zara"
-            },
-            "PubblicaCivico": {
-              "#text": "false"
-            },
-            "Cap": {
-              "#text": "20039"
-            },
-            "PubblicaIndirizzo": {
-              "#text": "true"
-            },
-            "Latitudine": {
-              "#text": "45.57089996"
-            },
-            "Longitudine": {
-              "#text": "8.92199993"
-            },
-            "Zoom": {
-              "#text": "12"
-            },
-            "PubblicaMappa": {
-              "#text": "true"
-            },
-            "Categoria": {
-              "#text": "1"
-            },
-            "Contratto": {
-              "#text": "V"
-            },
-            "Tipologia": {
-              "@attributes": {
-                "IDTipologia": "3"
-              },
-              "#text": "Villa"
-            },
-            "NrLocali": {
-              "#text": "2"
-            },
-            "Prezzo": {
-              "#text": "159000.0000"
-            },
-            "TrattativaRiservata": {
-              "#text": "false"
-            },
-            "MQSuperficie": {
-              "#text": "67"
-            },
-            "Riferimento": {
-              "#text": "VILLAFFITTATA"
-            },
-            "TipoSpese": {
-              "#text": "0"
-            },
-            "TipoProprieta": {
-              "#text": "1"
-            },
-            "Reddito": {
-              "#text": "true"
-            },
-            "DataInserimento": {
-              "#text": "2026-10-14T02:12:20"
-            },
-            "DataModifica": {
-              "#text": "2026-12-04T19:03:56"
-            },
-            "Descrizioni": {
-              "Descrizione": {
-                "@attributes": {
-                  "Lingua": "IT"
-                },
-                "Titolo": {
-                  "#text": "PORZIONE DI VILLA INDIPENDENTE GIARDINO PRIVATO BOX DOPPIO"
-                },
-                "Testo": {
-                  "#text": "IMMOBILE ATTUALMENTE REGOLARMENTE LOCATO CON CONTRATTO DI LOCAZIONE IN ESSERE FINO AL 30/09/2027, GARANTITA QUINDI RENDITA MENSILE SINO QUEL PERIODO DOVE L’IMMOBILE VERRÀ LIBERATO DALL'ATTUALE INQUILINO. PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE IVAN AL 335-1333080. CANEGRATE – VIA ZARA 16 -- PORZIONE DI VILLA INDIPENDENTE CON GIARDINO PRIVATO DI 200 MQ E BOX DOPPIO/DEPANDANCE. INDIPENDENZA, TRANQUILLITÀ E STAZIONE FERROVIARIA A POCO PIÙ DI 5 MINUTI A PIEDI! In tranquilla zona residenziale di Canegrate, in Via Zara, proponiamo in vendita una graziosa porzione di villa completamente indipendente, caratterizzata da un ampio giardino privato e da una posizione particolarmente strategica, ideale per chi desidera in posizione riservata ma senza rinunciare alla comodità dei principali servizi. Uno dei maggiori punti di forza è sicuramente la vicinanza alla stazione ferroviaria di Canegrate, raggiungibile comodamente a piedi in poco più di 5 minuti! Una soluzione particolarmente interessante per chi si sposta quotidianamente in treno per lavoro o studio, anche in direzione Milano. La posizione consente inoltre di raggiungere agevolmente Legnano e di usufruire dei numerosi servizi presenti sul territorio, tra cui negozi, supermercati, scuole, farmacie, attività commerciali e servizi di prima necessità. L'abitazione, di circa 70 mq, si sviluppa tra il piano rialzato e il piano seminterrato, con ambienti ben distribuiti e funzionali. Al piano rialzato troviamo un piacevole patio/terrazzo coperto d'ingresso, ideale anche per trascorrere momenti di relax all'aperto: troviamo poi il soggiorno, la cucina separata, il bagno con doccia e un'ampia camera matrimoniale. Attraverso una scala interna si raggiunge il piano seminterrato, dove è presente un ulteriore locale, attualmente organizzato come cameretta, che offre uno spazio aggiuntivo da utilizzare secondo le proprie esigenze. Le fotografie di questo ambiente verranno inserite prossimamente nell'annuncio. IL VERO VALORE AGGIUNTO? L'INDIPENDENZA TOTALE E IL GIARDINO PRIVATO DI CIRCA 200 MQ! Un ampio spazio esterno esclusivo, perfetto per chi possiede animali domestici, per lasciare giocare i bambini in libertà oppure semplicemente per godersi la bella stagione, organizzare pranzi e cene all'aperto, grigliate con amici e familiari o realizzare una piacevole zona relax immersa nel verde. A completamento della proprietà troviamo un box doppio in larghezza, attualmente organizzato internamente come una dépendance, che rappresenta un ulteriore spazio accessorio della proprietà, anche le fotografie di questo ambiente verranno inserite prossimamente nell'annuncio. Una soluzione immobiliare che unisce la privacy e l'indipendenza di una villa, la comodità di un grande giardino privato e una posizione davvero favorevole, con la stazione ferroviaria a pochi minuti a piedi e Legnano facilmente raggiungibile. DA NON PERDERE PER CHI CERCA INDIPENDENZA, SPAZI ESTERNI E COMODITÀ NEGLI SPOSTAMENTI!"
-                },
-                "TestoBreve": {}
-              }
-            },
-            "Residenziale": {
-              "NrLivelli": {
-                "#text": "2"
-              },
-              "PianiEdificio": {
-                "#text": "2"
-              },
-              "NrCamereLetto": {
-                "#text": "1"
-              },
-              "NrAltreCamere": {
-                "#text": "1"
-              },
-              "NrBagni": {
-                "#text": "1"
-              },
-              "Cucina": {
-                "#text": "2"
-              },
-              "NrTerrazzi": {
-                "#text": "1"
-              },
-              "NrBalconi": {
-                "#text": "1"
-              },
-              "BoxAuto": {
-                "#text": "2"
-              },
-              "NrPostiAuto": {
-                "#text": "3"
-              },
-              "Cantina": {
-                "#text": "1"
-              },
-              "Taverna": {
-                "#text": "1"
-              },
-              "GiardinoPrivato": {
-                "#text": "1"
-              },
-              "Riscaldamento": {
-                "#text": "1"
-              },
-              "Arredamento": {
-                "#text": "255"
-              },
-              "AnnoCostruzione": {
-                "#text": "1960"
-              },
-              "TipoCostruzione": {
-                "#text": "3"
-              },
-              "StatoManutenzione": {
-                "#text": "2"
-              },
-              "StatoCostruzione": {
-                "#text": "2"
-              },
-              "EsposizioneInterna": {
-                "#text": "true"
-              },
-              "EsposizioneEsterna": {
-                "#text": "true"
-              },
-              "LeggeClasseEnergetica": {
-                "#text": "0"
-              },
-              "InAttesaClasseEnergetica": {
-                "#text": "true"
-              }
-            },
-            "Immagini": {
-              "Immagine": [
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821947",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/1/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:14:23"
-                  },
-                  "Titolo": {
-                    "#text": "Zona"
-                  },
-                  "Posizione": {
-                    "#text": "1"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821948",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/2/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:14:28"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "2"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821949",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/3/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:14:35"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "3"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821950",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/4/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:14:40"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "4"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821951",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/5/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:14:46"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "5"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821952",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/6/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:14:53"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "6"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821953",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/7/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:14:59"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "7"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821954",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/8/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:04"
-                  },
-                  "Titolo": {
-                    "#text": "Cortile interno"
-                  },
-                  "Posizione": {
-                    "#text": "8"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821955",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/9/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:13"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "9"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821956",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/10/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:20"
-                  },
-                  "Titolo": {
-                    "#text": "Giardino"
-                  },
-                  "Posizione": {
-                    "#text": "10"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821957",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/11/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:26"
-                  },
-                  "Titolo": {
-                    "#text": "Facciata"
-                  },
-                  "Posizione": {
-                    "#text": "11"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821958",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/12/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:32"
-                  },
-                  "Titolo": {
-                    "#text": "Terrazzo"
-                  },
-                  "Posizione": {
-                    "#text": "12"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821961",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/13/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:48"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "13"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821959",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/14/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:38"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "14"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821960",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/15/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:43"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "15"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821962",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/16/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:53"
-                  },
-                  "Titolo": {
-                    "#text": "Cucina"
-                  },
-                  "Posizione": {
-                    "#text": "16"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821963",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/17/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:15:59"
-                  },
-                  "Titolo": {
-                    "#text": "Cucina"
-                  },
-                  "Posizione": {
-                    "#text": "17"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821964",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/18/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:05"
-                  },
-                  "Titolo": {
-                    "#text": "Cucina"
-                  },
-                  "Posizione": {
-                    "#text": "18"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821965",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/19/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:09"
-                  },
-                  "Titolo": {
-                    "#text": "Bagno"
-                  },
-                  "Posizione": {
-                    "#text": "19"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821966",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/20/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:12"
-                  },
-                  "Titolo": {
-                    "#text": "Bagno"
-                  },
-                  "Posizione": {
-                    "#text": "20"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821967",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/21/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:18"
-                  },
-                  "Titolo": {
-                    "#text": "Bagno"
-                  },
-                  "Posizione": {
-                    "#text": "21"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821968",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/22/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:24"
-                  },
-                  "Titolo": {
-                    "#text": "Bagno"
-                  },
-                  "Posizione": {
-                    "#text": "22"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821969",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/23/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:29"
-                  },
-                  "Titolo": {
-                    "#text": "Salone"
-                  },
-                  "Posizione": {
-                    "#text": "23"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821970",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/24/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:35"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "24"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821971",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/25/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:40"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "25"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821972",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/26/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:16:46"
-                  },
-                  "Titolo": {
-                    "#text": "Camera da letto"
-                  },
-                  "Posizione": {
-                    "#text": "26"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "561356809",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/27/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-12-04T18:03:51"
-                  },
-                  "Titolo": {
-                    "#text": "Interno non residenziale"
-                  },
-                  "Posizione": {
-                    "#text": "27"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "561356810",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/28/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-12-04T18:03:53"
-                  },
-                  "Titolo": {
-                    "#text": "Ufficio"
-                  },
-                  "Posizione": {
-                    "#text": "28"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "561356811",
-                    "Tipo": "F"
-                  },
-                  "URL": {
-                    "#text": "https://res.getrix.it/media/ad/133523184/29/m.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-12-04T18:03:54"
-                  },
-                  "Titolo": {
-                    "#text": "Ufficio"
-                  },
-                  "Posizione": {
-                    "#text": "29"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821945",
-                    "Tipo": "P"
-                  },
-                  "URL": {
-                    "#text": "http://mediaserver.getrix.it/plan/136088600/print.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:26:26"
-                  },
-                  "Posizione": {
-                    "#text": "30"
-                  }
-                },
-                {
-                  "@attributes": {
-                    "IDImmagine": "549821946",
-                    "Tipo": "P"
-                  },
-                  "URL": {
-                    "#text": "http://mediaserver.getrix.it/plan/136088602/print.jpg"
-                  },
-                  "DataModifica": {
-                    "#text": "2026-10-14T00:26:28"
-                  },
-                  "Posizione": {
-                    "#text": "31"
-                  }
-                }
-              ]
-            }
-          },
-          {
-            "@attributes": {
               "IDImmobile": "193806398"
             },
             "CodiceNazione": {
@@ -55602,18 +55128,30 @@
               "#text": "2026-10-29T20:24:35"
             },
             "Descrizioni": {
-              "Descrizione": {
-                "@attributes": {
-                  "Lingua": "IT"
+              "Descrizione": [
+                {
+                  "@attributes": {
+                    "Lingua": "EN"
+                  },
+                  "Titolo": {},
+                  "Testo": {
+                    "#text": "FOR APPOINTMENTS AND FURTHER INFORMATION, CALL ALESSANDRO ON 329.4125299. IMMOBILIARE MARSON, Via Sempione 186 – San Vittore Olona, offers for sale: Legnano (MI), Via San Gerolamo Emiliani We are offering for sale a detached single-family villa set on a plot with a large private garden surrounding the home on all four sides—ideal for anyone seeking independence, privacy and generous spaces to customise to suit their needs. Built in 1999, the property is arranged over several levels and offers excellent potential for expansion and enhancement. RAISED GROUND FLOOR – MAIN RESIDENCE The entrance leads into the living area, comprising a lounge and a spacious eat-in kitchen. The sleeping area includes two bedrooms and two bathrooms. The rooms feature independent heating with a condensing boiler installed in 2023, hot-and-cold air conditioning, and aluminium double-glazed windows. The floor is complemented by a terrace, balcony and covered porch—ideal spaces for relaxing outdoors. EXCELLENT POTENTIAL FOR EXPANSION Subject to verification of planning and building feasibility and obtaining the necessary permits, the covered porch could be converted to create additional living space. A proposed layout includes two bedrooms and a third bathroom. LOWER GROUND FLOOR AND ATTIC The lower ground floor, already equipped with a ventilated crawl space, is notably bright and lends itself to a variety of uses, such as a spacious rumpus room, hobby area, fitness space or rooms dedicated to personal interests. Any conversion for residential use is subject to verification that the requirements of current regulations are met. The property also includes a large attic, accessible via a ceiling hatch, providing additional ancillary space. ADDITIONAL FEATURES * Detached single-family villa with a private garden on all four sides * Double-width garage * 2023 condensing boiler * Hot-and-cold air conditioning * Motorised roller shutters * Two independent thermostats per floor * Plot with approximately 520 m³ of remaining development volume A PROPERTY WITH GREAT POTENTIAL An ideal home for anyone looking for a detached villa with generous living space, private outdoor areas and excellent opportunities for customisation, in a residential area of Legnano.--be09d576e90dca96df29fd9de20b2814!"
+                  },
+                  "TestoBreve": {}
                 },
-                "Titolo": {
-                  "#text": "VILLA UNIFAMILIARE CON AMPIO GIARDINO PRIVATO! BOX DOPPIO"
-                },
-                "Testo": {
-                  "#text": "PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE ALESSANDRO N° 329.4125299. IMMOBILIARE MARSON Via Sempione 186 – San Vittore Olona, Propone in vendita: Legnano (MI) Via San Gerolamo Emiliani Proponiamo in vendita una villa unifamiliare, inserita in un lotto con ampio giardino privato che circonda l’abitazione sui quattro lati, ideale per chi desidera indipendenza, privacy e ampi spazi da personalizzare secondo le proprie esigenze. La proprietà, realizzata nel 1999, si sviluppa su più livelli e offre interessanti possibilità di ampliamento e valorizzazione. PIANO RIALZATO – ABITAZIONE PRINCIPALE L’ingresso conduce alla zona giorno, composta da soggiorno e cucina abitabile. La zona notte comprende due camere da letto e doppi servizi. Gli ambienti sono dotati di riscaldamento autonomo con caldaia a condensazione installata nel 2023, impianto di climatizzazione caldo/freddo e serramenti in alluminio con doppi vetri. Il piano è arricchito da terrazzo, balcone e porticato, spazi ideali per godersi momenti di relax all’aperto. INTERESSANTI POSSIBILITÀ DI AMPLIAMENTO Il porticato offre la possibilità, previa verifica della fattibilità urbanistica ed edilizia e ottenimento delle necessarie autorizzazioni, di realizzare ulteriori ambienti abitativi, con un progetto che prevede due camere da letto e un terzo bagno. PIANO SEMINTERRATO E SOTTOTETTO Il piano seminterrato, già con vespaio, si distingue per la luminosità e si presta a molteplici utilizzi, come ampia taverna, zona hobby, area fitness o spazi dedicati alle proprie passioni. L’eventuale recupero a fini abitativi è subordinato alla verifica dei requisiti previsti dalla normativa vigente. Completa la proprietà un ampio sottotetto, accessibile tramite botola, che offre ulteriore spazio accessorio. ULTERIORI CARATTERISTICHE * Villa unifamiliare con giardino privato su quattro lati * Box doppio in larghezza * Caldaia a condensazione del 2023 * Climatizzazione caldo/freddo * Tapparelle Motorizzate * 2 termostati Indipendenti a piano * Lotto con volumetria residua di circa 520 mc UNA SOLUZIONE DAL GRANDE POTENZIALE Una proprietà ideale per chi cerca una villa indipendente con spazi generosi, aree esterne private e interessanti opportunità di personalizzazione, in un contesto residenziale di Legnano."
-                },
-                "TestoBreve": {}
-              }
+                {
+                  "@attributes": {
+                    "Lingua": "IT"
+                  },
+                  "Titolo": {
+                    "#text": "VILLA UNIFAMILIARE CON AMPIO GIARDINO PRIVATO! BOX DOPPIO"
+                  },
+                  "Testo": {
+                    "#text": "PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE ALESSANDRO N° 329.4125299. IMMOBILIARE MARSON Via Sempione 186 – San Vittore Olona, Propone in vendita: Legnano (MI) Via San Gerolamo Emiliani Proponiamo in vendita una villa unifamiliare, inserita in un lotto con ampio giardino privato che circonda l’abitazione sui quattro lati, ideale per chi desidera indipendenza, privacy e ampi spazi da personalizzare secondo le proprie esigenze. La proprietà, realizzata nel 1999, si sviluppa su più livelli e offre interessanti possibilità di ampliamento e valorizzazione. PIANO RIALZATO – ABITAZIONE PRINCIPALE L’ingresso conduce alla zona giorno, composta da soggiorno e cucina abitabile. La zona notte comprende due camere da letto e doppi servizi. Gli ambienti sono dotati di riscaldamento autonomo con caldaia a condensazione installata nel 2023, impianto di climatizzazione caldo/freddo e serramenti in alluminio con doppi vetri. Il piano è arricchito da terrazzo, balcone e porticato, spazi ideali per godersi momenti di relax all’aperto. INTERESSANTI POSSIBILITÀ DI AMPLIAMENTO Il porticato offre la possibilità, previa verifica della fattibilità urbanistica ed edilizia e ottenimento delle necessarie autorizzazioni, di realizzare ulteriori ambienti abitativi, con un progetto che prevede due camere da letto e un terzo bagno. PIANO SEMINTERRATO E SOTTOTETTO Il piano seminterrato, già con vespaio, si distingue per la luminosità e si presta a molteplici utilizzi, come ampia taverna, zona hobby, area fitness o spazi dedicati alle proprie passioni. L’eventuale recupero a fini abitativi è subordinato alla verifica dei requisiti previsti dalla normativa vigente. Completa la proprietà un ampio sottotetto, accessibile tramite botola, che offre ulteriore spazio accessorio. ULTERIORI CARATTERISTICHE * Villa unifamiliare con giardino privato su quattro lati * Box doppio in larghezza * Caldaia a condensazione del 2023 * Climatizzazione caldo/freddo * Tapparelle Motorizzate * 2 termostati Indipendenti a piano * Lotto con volumetria residua di circa 520 mc UNA SOLUZIONE DAL GRANDE POTENZIALE Una proprietà ideale per chi cerca una villa indipendente con spazi generosi, aree esterne private e interessanti opportunità di personalizzazione, in un contesto residenziale di Legnano."
+                  },
+                  "TestoBreve": {}
+                }
+              ]
             },
             "Residenziale": {
               "StatoImmobile": {
@@ -63756,7 +63294,7 @@
               "#text": "2026-12-04T17:41:52"
             },
             "DataModifica": {
-              "#text": "2026-12-04T17:08:37"
+              "#text": "2026-12-09T10:43:07"
             },
             "Descrizioni": {
               "Descrizione": {
@@ -63988,7 +63526,7 @@
               "#text": "Vittorio Veneto"
             },
             "Civico": {
-              "#text": "5"
+              "#text": "13"
             },
             "PubblicaCivico": {
               "#text": "false"
@@ -64000,10 +63538,10 @@
               "#text": "true"
             },
             "Latitudine": {
-              "#text": "45.58570099"
+              "#text": "45.58580017"
             },
             "Longitudine": {
-              "#text": "8.94169998"
+              "#text": "8.94139957"
             },
             "Zoom": {
               "#text": "12"
@@ -64048,7 +63586,7 @@
               "#text": "2026-12-04T18:48:45"
             },
             "DataModifica": {
-              "#text": "2026-12-08T11:15:34"
+              "#text": "2026-12-09T11:04:13"
             },
             "Descrizioni": {
               "Descrizione": {
@@ -64059,7 +63597,7 @@
                   "#text": "AMPIO 2 LOCALI + SERVIZI A PIANO ALTO, CON CANTINA, LIBERO!"
                 },
                 "Testo": {
-                  "#text": "IMMOBILIARE MARSON DI SAN VITTORE OLONA, VIA SEMPIONE 186, PROPONE: PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE MAURIZIO AL 331-5804563. San Vittore Olona (MI), Via Vittorio Veneto 5. Proponiamo in vendita un appartamento di due locali situato al terzo piano di una palazzina condominiale dotata di ascensore, ubicata in posizione comoda per raggiungere il centro e i principali servizi del paese, tra cui negozi, supermercati e scuole. L’abitazione, libera subito e proposta arredata, è così composta: ingresso sul disimpegno, soggiorno con accesso al balcone, cucina abitabile anch’essa con accesso al medesimo balcone, camera con balcone dedicato e bagno. I comodi balconi e la disposizione degli ambienti garantiscono all'appartamento un'ottima luminosità ! L'appartamento è stato mantenuto con cura e dispone di impianto di climatizzazione Daikin, presente sia nella camera da letto che nel disimpegno, bagno recentemente ristrutturato, serramenti in PVC/alluminio con doppio vetro e videocitofono, tutti elementi che contribuiscono al comfort abitativo. La presenza dell'ascensore rende agevole l'accesso all'abitazione. Riscaldamento centralizzato. Completa la proprietà un comodo solaio! La soluzione ideale per chi desidera un appartamento pronto da abitare, venduto arredato, in posizione comoda e ben servita. Spese condominiali fisse escluse quote riscaldamento di €150 mensili ca."
+                  "#text": "IMMOBILIARE MARSON DI SAN VITTORE OLONA, VIA SEMPIONE 186, PROPONE: PER APPUNTAMENTI E MAGGIORI INFORMAZIONI CHIAMARE MAURIZIO AL 331-5804563. San Vittore Olona (MI), Via Vittorio Veneto 13. Proponiamo in vendita un appartamento di due locali situato al terzo piano di una palazzina condominiale dotata di ascensore, ubicata in posizione comoda per raggiungere il centro e i principali servizi del paese, tra cui negozi, supermercati e scuole. L’abitazione, libera subito e proposta arredata, è così composta: ingresso sul disimpegno, soggiorno con accesso al balcone, cucina abitabile anch’essa con accesso al medesimo balcone, camera con balcone dedicato e bagno. I comodi balconi e la disposizione degli ambienti garantiscono all'appartamento un'ottima luminosità ! L'appartamento è stato mantenuto con cura e dispone di impianto di climatizzazione Daikin, presente sia nella camera da letto che nel disimpegno, bagno recentemente ristrutturato, serramenti in PVC/alluminio con doppio vetro e videocitofono, tutti elementi che contribuiscono al comfort abitativo. La presenza dell'ascensore rende agevole l'accesso all'abitazione. Riscaldamento centralizzato. Completa la proprietà un comodo solaio! La soluzione ideale per chi desidera un appartamento pronto da abitare, venduto arredato, in posizione comoda e ben servita. Spese condominiali fisse escluse quote riscaldamento di €150 mensili ca."
                 },
                 "TestoBreve": {}
               }
@@ -78188,18 +77726,30 @@
               "#text": "2026-01-28T19:06:44"
             },
             "Descrizioni": {
-              "Descrizione": {
-                "@attributes": {
-                  "Lingua": "IT"
+              "Descrizione": [
+                {
+                  "@attributes": {
+                    "Lingua": "EN"
+                  },
+                  "Titolo": {},
+                  "Testo": {
+                    "#text": "For information, contact Edoardo on 353-4635316 or the San Giorgio su Legnano office on 0331-410300. In Legnano, in a semi-central area just a few steps from the railway station, we are offering a semi-detached villa with a large garden. Recently renovated, the property comprises two apartments, each with a separate entrance. On the ground floor is a two-bedroom apartment of approximately 75 sq m, with security grilles on all windows, PVC window frames, air conditioning and an external service bathroom. The first floor, accessed via an internal staircase, features a fitted kitchen, living room, bedroom, small bedroom and an exceptionally spacious bathroom with a shower, bathtub, and space for a washing machine and tumble dryer. The rooms are bright. The living room and bedroom both open onto a small terrace. Air conditioning is installed in every room. The approximately 500 sq m garden has an irrigation system and a vegetable patch. The property also includes five garages and a covered barbecue area with a masonry oven and food-preparation equipment. The property is in excellent condition and available immediately. The existing furnishings may be included. Ideal for two families or a large family looking for plenty of living space. Well worth a viewing! For information, contact Edoardo on 353-4635316 or the San Giorgio su Legnano office on 0331-410300.--96f2f83722fa53fbbf1dfce645801635!"
+                  },
+                  "TestoBreve": {}
                 },
-                "Titolo": {
-                  "#text": "Villa Bifamiliare con ampio giardino Legnano"
-                },
-                "Testo": {
-                  "#text": "Per informazioni Edoardo 353-4635316 o 0331-410300 ufficio di San Giorgio su Legnano A Legnano, in zona semi centrale, a pochi passi dalla Stazione ferroviaria, proponiamo Villa Bifamiliare con ampio giardino. La proprietà recentemente ristrutturata è composta da due appartamenti con entrata separata. Al piano terra troviamo un trilocale di circa 75 mq con inferiate a tutte le finestre, infissi in pvc, aria condizionata, bagno esterno di servizio. Al primo piano al quale si accede tramite scala interna troviamo cucina abitabile, soggiorno, camera da letto, cameretta e bagno di dimensioni più che generose con doccia, vasca da bagno e zona per Lavatrice e asciugatrice. I locali sono luminosi. soggiorno e camera sono servite da terrazzino. Impianto di climatizzazione in ogni ambiente. Giardino di circa 500 mq con impianto di irrigazione e orto, sulla proprietà sono presenti 5 box e zona barbecue coperta con forno in muratura e attrezzatura per preparazione dei cibi. L'immobile si presenta in ottimo stato e libero subito. Possibilità arredo presente. Ideale per due nuclei familiari o per famiglia numerosa in cerca dei propri spazi abitativi. Merita Visione! Per informazioni Edoardo 353-4635316 o 0331-410300 ufficio di San Giorgio su Legnano"
-                },
-                "TestoBreve": {}
-              }
+                {
+                  "@attributes": {
+                    "Lingua": "IT"
+                  },
+                  "Titolo": {
+                    "#text": "Villa Bifamiliare con ampio giardino Legnano"
+                  },
+                  "Testo": {
+                    "#text": "Per informazioni Edoardo 353-4635316 o 0331-410300 ufficio di San Giorgio su Legnano A Legnano, in zona semi centrale, a pochi passi dalla Stazione ferroviaria, proponiamo Villa Bifamiliare con ampio giardino. La proprietà recentemente ristrutturata è composta da due appartamenti con entrata separata. Al piano terra troviamo un trilocale di circa 75 mq con inferiate a tutte le finestre, infissi in pvc, aria condizionata, bagno esterno di servizio. Al primo piano al quale si accede tramite scala interna troviamo cucina abitabile, soggiorno, camera da letto, cameretta e bagno di dimensioni più che generose con doccia, vasca da bagno e zona per Lavatrice e asciugatrice. I locali sono luminosi. soggiorno e camera sono servite da terrazzino. Impianto di climatizzazione in ogni ambiente. Giardino di circa 500 mq con impianto di irrigazione e orto, sulla proprietà sono presenti 5 box e zona barbecue coperta con forno in muratura e attrezzatura per preparazione dei cibi. L'immobile si presenta in ottimo stato e libero subito. Possibilità arredo presente. Ideale per due nuclei familiari o per famiglia numerosa in cerca dei propri spazi abitativi. Merita Visione! Per informazioni Edoardo 353-4635316 o 0331-410300 ufficio di San Giorgio su Legnano"
+                  },
+                  "TestoBreve": {}
+                }
+              ]
             },
             "Residenziale": {
               "StatoImmobile": {
