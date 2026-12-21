@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:18:15.703169Z",
+  "generated_at": "2026-12-21T12:09:15.879053Z",
   "feeds": {
     "12C22AD2-7740-46E9-9676-C051C9C6D674.xml": {
       "source_url": "http://feed.getrix.it/xml/12C22AD2-7740-46E9-9676-C051C9C6D674.zip",
@@ -51790,18 +51790,30 @@
               "#text": "2026-10-15T18:43:45"
             },
             "Descrizioni": {
-              "Descrizione": {
-                "@attributes": {
-                  "Lingua": "IT"
+              "Descrizione": [
+                {
+                  "@attributes": {
+                    "Lingua": "ES"
+                  },
+                  "Titolo": {},
+                  "Testo": {
+                    "#text": "PARA CITAS O MÁS INFORMACIÓN, ESCRIBA POR WHATSAPP A ALESSANDRO, N.º 329.4125299. Cerro Maggiore (MI), Via Bellini 33 ¡Disponible de inmediato! -- ¡COMPLETAMENTE AMUEBLADO! En un edificio de 2005, con pocos vecinos, apartamento de tres habitaciones situado en la primera planta, sin ascensor. Consta de salón con cocina abierta (lavavajillas incluido), pasillo, dos dormitorios y baño con ventana (lavadora y secadora). Desde la zona de día se accede a una amplia terraza. Calefacción autónoma. Posibilidad de aparcar en el exterior del edificio. ¡CONTRATO DE ALQUILER TEMPORAL! SE REQUIEREN REFERENCIAS Y JUSTIFICANTES DE INGRESOS. NO SE ADMITEN ANIMALES. PARA CITAS O MÁS INFORMACIÓN, ESCRIBA POR WHATSAPP A ALESSANDRO, N.º 329.4125299.--31285df15cf0186a8a950d187fcaaf0e!"
+                  },
+                  "TestoBreve": {}
                 },
-                "Titolo": {
-                  "#text": "TRILOCALE ARREDATO CON TERRAZZO!"
-                },
-                "Testo": {
-                  "#text": "PER APPUNTAMENTI O MAGGIORI INFORMAZIONI SCRIVERE SU WHATSAPP ALESSANDRO N. 329.4125299. Cerro Maggiore (MI) via Bellini 33 Libera Subito! -- COMPLETAMENTE ARREDATO !!! In un contesto del 2005, caratterizzato da poche famiglie, tre locali situato al piano primo senza ascensore composto da soggiorno con cucina a vista (lavastoviglie inclusa), disimpegno, due camere da letto, bagno finestrato (lavatrice e asciugatrice). Dalla zona giorno è possibile accedere ad un ampio terrazzo. Riscaldamento autonomo. Possibilità posteggio all'esterno del contesto. CONTRATTO TRANSITORIO!!! PERSONE REFERENZIATE CON REDDITI DIMOSTRABILI. NO ANIMALI. PER APPUNTAMENTI O MAGGIORI INFORMAZIONI SCRIVERE SU WHATSAPP ALESSANDRO N. 329.4125299."
-                },
-                "TestoBreve": {}
-              }
+                {
+                  "@attributes": {
+                    "Lingua": "IT"
+                  },
+                  "Titolo": {
+                    "#text": "TRILOCALE ARREDATO CON TERRAZZO!"
+                  },
+                  "Testo": {
+                    "#text": "PER APPUNTAMENTI O MAGGIORI INFORMAZIONI SCRIVERE SU WHATSAPP ALESSANDRO N. 329.4125299. Cerro Maggiore (MI) via Bellini 33 Libera Subito! -- COMPLETAMENTE ARREDATO !!! In un contesto del 2005, caratterizzato da poche famiglie, tre locali situato al piano primo senza ascensore composto da soggiorno con cucina a vista (lavastoviglie inclusa), disimpegno, due camere da letto, bagno finestrato (lavatrice e asciugatrice). Dalla zona giorno è possibile accedere ad un ampio terrazzo. Riscaldamento autonomo. Possibilità posteggio all'esterno del contesto. CONTRATTO TRANSITORIO!!! PERSONE REFERENZIATE CON REDDITI DIMOSTRABILI. NO ANIMALI. PER APPUNTAMENTI O MAGGIORI INFORMAZIONI SCRIVERE SU WHATSAPP ALESSANDRO N. 329.4125299."
+                  },
+                  "TestoBreve": {}
+                }
+              ]
             },
             "Residenziale": {
               "StatoImmobile": {
@@ -63415,7 +63427,6 @@
                   "DataModifica": {
                     "#text": "2026-12-19T10:08:02"
                   },
-                  "Titolo": {},
                   "Posizione": {
                     "#text": "33"
                   }
@@ -63431,7 +63442,6 @@
                   "DataModifica": {
                     "#text": "2026-12-19T10:08:03"
                   },
-                  "Titolo": {},
                   "Posizione": {
                     "#text": "34"
                   }
@@ -63447,7 +63457,6 @@
                   "DataModifica": {
                     "#text": "2026-12-19T10:08:03"
                   },
-                  "Titolo": {},
                   "Posizione": {
                     "#text": "35"
                   }
