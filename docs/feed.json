@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:20:26.908872Z",
+  "generated_at": "2026-12-28T13:33:22.343654Z",
   "feeds": {
     "12C22AD2-7740-46E9-9676-C051C9C6D674.xml": {
       "source_url": "http://feed.getrix.it/xml/12C22AD2-7740-46E9-9676-C051C9C6D674.zip",
@@ -63824,6 +63824,162 @@
                   }
                 }
               ]
+            }
+          },
+          {
+            "@attributes": {
+              "IDImmobile": "193901056"
+            },
+            "CodiceNazione": {
+              "#text": "IT"
+            },
+            "CodiceComune": {
+              "#text": "015072"
+            },
+            "Comune": {
+              "#text": "Cerro Maggiore"
+            },
+            "Zona": {
+              "#text": "Cantalupo"
+            },
+            "Strada": {
+              "@attributes": {
+                "IDStrada": "54"
+              },
+              "#text": "via"
+            },
+            "Indirizzo": {
+              "#text": "San Bartolomeo"
+            },
+            "Civico": {
+              "#text": "10"
+            },
+            "PubblicaCivico": {
+              "#text": "false"
+            },
+            "Cap": {
+              "#text": "20023"
+            },
+            "PubblicaIndirizzo": {
+              "#text": "true"
+            },
+            "Latitudine": {
+              "#text": "45.57949829"
+            },
+            "Longitudine": {
+              "#text": "8.97889996"
+            },
+            "Zoom": {
+              "#text": "12"
+            },
+            "PubblicaMappa": {
+              "#text": "true"
+            },
+            "Categoria": {
+              "#text": "1"
+            },
+            "Contratto": {
+              "#text": "V"
+            },
+            "Tipologia": {
+              "@attributes": {
+                "IDTipologia": "1"
+              },
+              "#text": "Appartamento"
+            },
+            "NrLocali": {
+              "#text": "3"
+            },
+            "Prezzo": {
+              "#text": "89000.0000"
+            },
+            "TrattativaRiservata": {
+              "#text": "false"
+            },
+            "MQSuperficie": {
+              "#text": "81"
+            },
+            "Riferimento": {
+              "#text": "APPARTAMENTO IN CORTE A CANTALUPO"
+            },
+            "TipoSpese": {
+              "#text": "0"
+            },
+            "TipoProprieta": {
+              "#text": "1"
+            },
+            "DataInserimento": {
+              "#text": "2026-12-26T22:24:43"
+            },
+            "DataModifica": {
+              "#text": "2026-12-26T22:30:06"
+            },
+            "Descrizioni": {
+              "Descrizione": {
+                "@attributes": {
+                  "Lingua": "IT"
+                },
+                "Titolo": {
+                  "#text": "CANTALUPO - CASA DI CORTE AL PIANO TERRA"
+                },
+                "Testo": {
+                  "#text": "Nel cuore di Cantalupo, affacciato sulla piazza principale, proponiamo in vendita un appartamento al piano terra inserito in una caratteristica corte privata, riservata e protetta da cancello automatico. La posizione rappresenta uno dei principali punti di forza della proprietà: la centralità del contesto, con i servizi e i principali punti di riferimento del paese a portata di mano, si accompagna alla tranquillità e alla riservatezza di una piccola corte chiusa, che offre un ambiente raccolto e protetto. Ulteriore comodità è rappresentata dalla possibilità di parcheggiare la propria auto direttamente di fronte all'abitazione, all'interno della corte. L'appartamento si sviluppa su un unico livello ed è composto da un soggiorno posto all'ingresso, una cucina abitabile, un bagno in buono stato di manutenzione e due ulteriori locali che necessitano di interventi di ristrutturazione e che, attraverso un'adeguata ridistribuzione degli spazi, possono essere trasformati in due camere da letto, dando vita a una soluzione abitativa con zona giorno e zona notte ben distinte. Completa la proprietà una cantina al piano interrato di circa 25 mq, uno spazio accessorio di dimensioni generose, ideale come deposito o locale di servizio. Una soluzione interessante per chi cerca la comodità di una posizione centrale, senza rinunciare alla tranquillità di un contesto riservato, con la possibilità di personalizzare gli ambienti secondo le proprie esigenze."
+                },
+                "TestoBreve": {}
+              }
+            },
+            "Residenziale": {
+              "StatoImmobile": {
+                "#text": "1"
+              },
+              "NrLivelli": {
+                "#text": "1"
+              },
+              "PianoFuoriTerra": {
+                "#text": "1"
+              },
+              "PianiEdificio": {
+                "#text": "1"
+              },
+              "NrCamereLetto": {
+                "#text": "2"
+              },
+              "NrAltreCamere": {
+                "#text": "1"
+              },
+              "NrBagni": {
+                "#text": "1"
+              },
+              "Cucina": {
+                "#text": "1"
+              },
+              "NrPostiAuto": {
+                "#text": "1"
+              },
+              "Riscaldamento": {
+                "#text": "1"
+              },
+              "CategoriaCatastale": {
+                "#text": "A/4"
+              },
+              "AnnoCostruzione": {
+                "#text": "1950"
+              },
+              "TipoCostruzione": {
+                "#text": "1"
+              },
+              "StatoManutenzione": {
+                "#text": "5"
+              },
+              "StatoCostruzione": {
+                "#text": "5"
+              },
+              "LeggeClasseEnergetica": {
+                "#text": "0"
+              },
+              "InAttesaClasseEnergetica": {
+                "#text": "true"
+              }
             }
           }
         ]
